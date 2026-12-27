@@ -1,1 +1,415 @@
-{"updated":"","sites":[],"items":[]}
+{
+ "updated": "27 Dec 2026, 04:30 PM IST",
+ "sites": [
+  {
+   "name": "UPSC",
+   "url": "https://upsc.gov.in/",
+   "ok": true
+  },
+  {
+   "name": "SSC",
+   "url": "https://ssc.gov.in/",
+   "ok": false
+  },
+  {
+   "name": "NTA",
+   "url": "https://nta.ac.in/",
+   "ok": true
+  },
+  {
+   "name": "IBPS",
+   "url": "https://www.ibps.in/",
+   "ok": false
+  },
+  {
+   "name": "UPPSC",
+   "url": "https://uppsc.up.nic.in/",
+   "ok": true
+  },
+  {
+   "name": "Railway (RRB Chandigarh)",
+   "url": "https://www.rrbcdg.gov.in/",
+   "ok": false
+  }
+ ],
+ "items": [
+  {
+   "title": "Examination Calendar",
+   "url": "https://www.upsc.gov.in/examination-calendar/",
+   "source": "UPSC",
+   "type": "Exam updates",
+   "seen": "27 Dec 2026"
+  },
+  {
+   "title": "Active Examinations",
+   "url": "https://www.upsc.gov.in/active-examinations/",
+   "source": "UPSC",
+   "type": "Exam updates",
+   "seen": "27 Dec 2026"
+  },
+  {
+   "title": "Previous Exam Details",
+   "url": "https://www.upsc.gov.in/previous-exam-details/",
+   "source": "UPSC",
+   "type": "Exam updates",
+   "seen": "27 Dec 2026"
+  },
+  {
+   "title": "Status of Lateral Recruitment Cases (Advertisement-wise)",
+   "url": "https://www.upsc.gov.in/",
+   "source": "UPSC",
+   "type": "Job forms",
+   "seen": "27 Dec 2026"
+  },
+  {
+   "title": "Interview Schedules",
+   "url": "https://www.upsc.gov.in/status-of-lateral-recruitment-cases-advertisement-wise/interview-schedules/",
+   "source": "UPSC",
+   "type": "Exam updates",
+   "seen": "27 Dec 2026"
+  },
+  {
+   "title": "Online Recruitment Application (ORA) open_in_new",
+   "url": "https://upsconline.nic.in/",
+   "source": "UPSC",
+   "type": "Job forms",
+   "seen": "27 Dec 2026"
+  },
+  {
+   "title": "Status of Recruitment Cases (Advertisement-wise)",
+   "url": "https://www.upsc.gov.in/",
+   "source": "UPSC",
+   "type": "Job forms",
+   "seen": "27 Dec 2026"
+  },
+  {
+   "title": "Interview Schedules",
+   "url": "https://www.upsc.gov.in/status-of-recruitment-cases-advertisement-wise/interview-schedules/",
+   "source": "UPSC",
+   "type": "Exam updates",
+   "seen": "27 Dec 2026"
+  },
+  {
+   "title": "Recruitment Cases kept on hold on account of Pending Litigations",
+   "url": "https://www.upsc.gov.in/status-of-recruitment-cases-advertisement-wise/recruitment-cases-kept-on-hold-on-account-of-pending-litigations/",
+   "source": "UPSC",
+   "type": "Job forms",
+   "seen": "27 Dec 2026"
+  },
+  {
+   "title": "Recruitment Tests",
+   "url": "https://www.upsc.gov.in/",
+   "source": "UPSC",
+   "type": "Job forms",
+   "seen": "27 Dec 2026"
+  },
+  {
+   "title": "Schedule for Recruitment Tests and Interviews",
+   "url": "https://www.upsc.gov.in/recruitment-tests/schedule-for-recruitment-tests-and-interviews/",
+   "source": "UPSC",
+   "type": "Job forms",
+   "seen": "27 Dec 2026"
+  },
+  {
+   "title": "e-admit Card open_in_new",
+   "url": "https://upsconline.nic.in/",
+   "source": "UPSC",
+   "type": "Admit cards",
+   "seen": "27 Dec 2026"
+  },
+  {
+   "title": "Provisional Answer Key",
+   "url": "https://www.upsc.gov.in/recruitment-tests/provisional-answer-key/",
+   "source": "UPSC",
+   "type": "Exam updates",
+   "seen": "27 Dec 2026"
+  },
+  {
+   "title": "Recruitment Representation on Question Papers open_in_new",
+   "url": "https://upsconline.nic.in/",
+   "source": "UPSC",
+   "type": "Job forms",
+   "seen": "27 Dec 2026"
+  },
+  {
+   "title": "Recruitment Representation on Question Papers",
+   "url": "https://www.upsc.gov.in/recruitment-representation-on-question-papers/",
+   "source": "UPSC",
+   "type": "Job forms",
+   "seen": "27 Dec 2026"
+  },
+  {
+   "title": "Joint Entrance Examination (JEE)",
+   "url": "https://jeemain.nta.nic.in",
+   "source": "NTA",
+   "type": "Exam updates",
+   "seen": "27 Dec 2026"
+  },
+  {
+   "title": "All India Sainik School Entrance Exam (AISSEE)",
+   "url": "https://exams.nta.nic.in/sainik-school-society/",
+   "source": "NTA",
+   "type": "Exam updates",
+   "seen": "27 Dec 2026"
+  },
+  {
+   "title": "Rashtriya Indian Military College Entrance Examination (RIMCEE)",
+   "url": "https://exams.nta.nic.in/rimcee/",
+   "source": "NTA",
+   "type": "Exam updates",
+   "seen": "27 Dec 2026"
+  },
+  {
+   "title": "Common Entrance Examination for Army Cadet College (ACCCEE)",
+   "url": "https://exams.nta.nic.in/acccee/",
+   "source": "NTA",
+   "type": "Exam updates",
+   "seen": "27 Dec 2026"
+  },
+  {
+   "title": "ICAR's All India Entrance Examination (ICAR-AIEEA/AICE-JRF/SRF-Ph.D.)",
+   "url": "https://exams.nta.nic.in/icar/",
+   "source": "NTA",
+   "type": "Exam updates",
+   "seen": "27 Dec 2026"
+  },
+  {
+   "title": "National Institute of Fashion Technology Entrance Examination (NIFTEE)",
+   "url": "https://exams.nta.nic.in/niftee/",
+   "source": "NTA",
+   "type": "Exam updates",
+   "seen": "27 Dec 2026"
+  },
+  {
+   "title": "Hotel Management Joint Entrance Examination (NCHM-JEE)",
+   "url": "https://exams.nta.nic.in/nchm-jee/",
+   "source": "NTA",
+   "type": "Exam updates",
+   "seen": "27 Dec 2026"
+  },
+  {
+   "title": "Exam Centres Empanelment",
+   "url": "https://eoi.nta.gov.in/",
+   "source": "NTA",
+   "type": "Exam updates",
+   "seen": "27 Dec 2026"
+  },
+  {
+   "title": "Duplicate Score Card",
+   "url": "https://nta.ac.in/",
+   "source": "NTA",
+   "type": "Results",
+   "seen": "27 Dec 2026"
+  },
+  {
+   "title": "Procedure for Duplicate Score Card",
+   "url": "https://nta.ac.in/Download/Notice/Duplicate_Score_Card.pdf",
+   "source": "NTA",
+   "type": "Results",
+   "seen": "27 Dec 2026"
+  },
+  {
+   "title": "Public Notice Corrigendum to the Information Bulletin of UGC-NET December 2026 Examination",
+   "url": "http://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/202610161905649093.pdf",
+   "source": "NTA",
+   "type": "Exam updates",
+   "seen": "27 Dec 2026"
+  },
+  {
+   "title": "Engineering Joint Entrance Examination - (Main)",
+   "url": "https://nta.ac.in/Engineeringexam",
+   "source": "NTA",
+   "type": "Exam updates",
+   "seen": "27 Dec 2026"
+  },
+  {
+   "title": "MOOCs Swayam Examination",
+   "url": "https://nta.ac.in/Swayamexam",
+   "source": "NTA",
+   "type": "Exam updates",
+   "seen": "27 Dec 2026"
+  },
+  {
+   "title": "{{'Examinations_HM' | translate }}",
+   "url": "https://uppsc.up.nic.in/",
+   "source": "UPPSC",
+   "type": "Exam updates",
+   "seen": "27 Dec 2026"
+  },
+  {
+   "title": "{{'ActiveExam_HM' | translate }}",
+   "url": "https://uppsc.up.nic.in/FooterPages/Upcoming-Exams",
+   "source": "UPPSC",
+   "type": "Exam updates",
+   "seen": "27 Dec 2026"
+  },
+  {
+   "title": "{{'ForthcomExam_HM' | translate }}",
+   "url": "https://uppsc.up.nic.in/FooterPages/Upcoming-Exams",
+   "source": "UPPSC",
+   "type": "Exam updates",
+   "seen": "27 Dec 2026"
+  },
+  {
+   "title": "{{'ExamCal_HM' | translate }}",
+   "url": "https://uppsc.up.nic.in/PublicPages/Examinations_Details.aspx?ID=EC",
+   "source": "UPPSC",
+   "type": "Exam updates",
+   "seen": "27 Dec 2026"
+  },
+  {
+   "title": "{{'Recruitment_HM' | translate }}",
+   "url": "https://uppsc.up.nic.in/",
+   "source": "UPPSC",
+   "type": "Job forms",
+   "seen": "27 Dec 2026"
+  },
+  {
+   "title": "{{'InterviewOnly_HM' | translate }}",
+   "url": "https://uppsc.up.nic.in/PublicPages/Recruitment_Details.aspx?ID=IO",
+   "source": "UPPSC",
+   "type": "Exam updates",
+   "seen": "27 Dec 2026"
+  },
+  {
+   "title": "{{'ExaminationOnly_HM' | translate }}",
+   "url": "https://uppsc.up.nic.in/PublicPages/Recruitment_Details.aspx?ID=EO",
+   "source": "UPPSC",
+   "type": "Exam updates",
+   "seen": "27 Dec 2026"
+  },
+  {
+   "title": "{{'ExaminationAndInterviewOnly_HM' | translate }}",
+   "url": "https://uppsc.up.nic.in/PublicPages/Recruitment_Details.aspx?ID=EI",
+   "source": "UPPSC",
+   "type": "Exam updates",
+   "seen": "27 Dec 2026"
+  },
+  {
+   "title": "{{'PreExamMainExamInt_HM' | translate }}",
+   "url": "https://uppsc.up.nic.in/PublicPages/Recruitment_Details.aspx?ID=EIM",
+   "source": "UPPSC",
+   "type": "Exam updates",
+   "seen": "27 Dec 2026"
+  },
+  {
+   "title": "{{'DwldInterviewLetterDirect_HM' | translate }}",
+   "url": "https://uppsc.up.nic.in/CandidatePages/IntLtr/Interview_DetailsShowByAdvertisement_New.aspx",
+   "source": "UPPSC",
+   "type": "Exam updates",
+   "seen": "27 Dec 2026"
+  },
+  {
+   "title": "{{'DwldSyllabus_HM' | translate }}",
+   "url": "https://uppsc.up.nic.in/CandidatePages/Syllabus/Syllabus_PostWise.aspx?ID=4",
+   "source": "UPPSC",
+   "type": "Exam updates",
+   "seen": "27 Dec 2026"
+  },
+  {
+   "title": "RESULT OF ADVT. NO. D-1/E-1/2026, MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY),..",
+   "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdXvQeR/EqPVi",
+   "source": "UPPSC",
+   "type": "Results",
+   "seen": "27 Dec 2026"
+  },
+  {
+   "title": "NOTICE REGARDING EXTENSION OF THE LAST DATE FOR ADVT. NO. A-6/E-1/2026: U.P. JUD..",
+   "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdXqjKI7cUxzE",
+   "source": "UPPSC",
+   "type": "Job forms",
+   "seen": "27 Dec 2026"
+  },
+  {
+   "title": "RESULT OF ADVT. NO:-D-1/E-1/2026, MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY) ..",
+   "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagldjThZjoT+Ruxenxa0FgCl",
+   "source": "UPPSC",
+   "type": "Results",
+   "seen": "27 Dec 2026"
+  },
+  {
+   "title": "RESULT OF ADVT. NO. D-1/E-1/2026,MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY)/A..",
+   "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagn3Lnqaz4gdq47NrLLiwkPi",
+   "source": "UPPSC",
+   "type": "Results",
+   "seen": "27 Dec 2026"
+  },
+  {
+   "title": "NOTICE REGARDING ADVT. NO. D-6/E-1/2025, MEDICAL HEALTH AND FAMILY WELFARE DEPAR..",
+   "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagkIY3nIrO0zxJUy3AgqZ4Ub",
+   "source": "UPPSC",
+   "type": "Job forms",
+   "seen": "27 Dec 2026"
+  },
+  {
+   "title": "UPPSC Exam Calendar 2026",
+   "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagmIqec6cDg6BUi0bxHlS/Ba",
+   "source": "UPPSC",
+   "type": "Exam updates",
+   "seen": "27 Dec 2026"
+  },
+  {
+   "title": "CLICK HERE TO APPLY FOR ADVT.NO. A-6/E-1/2026, U.P. JUDICIAL SERVICE CIVIL JUDGE (JUNIOR DIVISION) EXAM.-2026.",
+   "url": "https://uppsc.up.nic.in/CandidatePages/Notifications.aspx",
+   "source": "UPPSC",
+   "type": "Job forms",
+   "seen": "27 Dec 2026"
+  },
+  {
+   "title": "{{'DownloadExamDistSlip_HM' | translate }}",
+   "url": "https://uppsc.up.nic.in/CandidatePages/Advertismentwise_DownloadDocument.aspx?inptprmtr=dc",
+   "source": "UPPSC",
+   "type": "Exam updates",
+   "seen": "27 Dec 2026"
+  },
+  {
+   "title": "31 Dec 2026 NOTICE REGARDING ADVT. NO. D-6/E-1/2025, MEDICAL HEALTH AND FAMILY WELFARE DEPARTMENT UTTAR PRADESH, DENTAL SURGEON S-8/02",
+   "url": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagkIY3nIrO0zxAYQ8Jqy3+nN",
+   "source": "UPPSC",
+   "type": "Job forms",
+   "seen": "27 Dec 2026"
+  },
+  {
+   "title": "31 Dec 2026 UPPSC Exam Calendar 2026",
+   "url": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagmIqec6cDg6Bagq4jCvO4Zt",
+   "source": "UPPSC",
+   "type": "Exam updates",
+   "seen": "27 Dec 2026"
+  },
+  {
+   "title": "24 Jan 2027 RESULT OF ADVT. NO. D-1/E-1/2026, MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY), ASSISTANT PROFESSOR ANESTHESIOLOGY, S-08/45",
+   "url": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagl8gTp44jEYdVM8EvZkNeAb",
+   "source": "UPPSC",
+   "type": "Results",
+   "seen": "27 Dec 2026"
+  },
+  {
+   "title": "27 Dec 2026 RESULT OF ADVT. NO:-D-1/E-1/2026, MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY) / PROFESSOR ANESTHESIOLOGY, S-08/05...",
+   "url": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagldjThZjoT+Rq4bXywJdNOO",
+   "source": "UPPSC",
+   "type": "Results",
+   "seen": "27 Dec 2026"
+  },
+  {
+   "title": "13 Dec 2027 RESULT OF ADVT. NO. D-1/E-1/2026,MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY)/ASSISTANT PROFESSOR EMERGENCY MEDICINE, S-08/43",
+   "url": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagn3Lnqaz4gdqx9TZEVjD3pj",
+   "source": "UPPSC",
+   "type": "Results",
+   "seen": "27 Dec 2026"
+  },
+  {
+   "title": "08 Jan 2027 NOTICE REGARDING EXTENSION OF THE LAST DATE FOR ADVT. NO. A-6/E-1/2026: U.P. JUDICIAL SERVICE CIVIL JUDGE (JUNIOR DIVISION) EXAMINATION-2026",
+   "url": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagl8gTp44jEYded7A36E6G0R",
+   "source": "UPPSC",
+   "type": "Job forms",
+   "seen": "27 Dec 2026"
+  },
+  {
+   "title": "Click here to view List of Candidates who are not selected in P.C.S. Examination-2022, but Qualified for Interview in P.C.S - 2022 (In Merit Order).",
+   "url": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagk9q6upnHHyW7Pdh9qfF6wa",
+   "source": "UPPSC",
+   "type": "Exam updates",
+   "seen": "27 Dec 2026"
+  }
+ ]
+}
