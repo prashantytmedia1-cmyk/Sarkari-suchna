@@ -1,5 +1,5 @@
 {
- "updated": "27 Dec 2026, 04:30 PM IST",
+ "updated": "27 Dec 2026, 11:37 PM IST",
  "sites": [
   {
    "name": "UPSC",
@@ -19,7 +19,7 @@
   {
    "name": "IBPS",
    "url": "https://www.ibps.in/",
-   "ok": false
+   "ok": true
   },
   {
    "name": "UPPSC",
@@ -408,6 +408,104 @@
    "title": "Click here to view List of Candidates who are not selected in P.C.S. Examination-2022, but Qualified for Interview in P.C.S - 2022 (In Merit Order).",
    "url": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagk9q6upnHHyW7Pdh9qfF6wa",
    "source": "UPPSC",
+   "type": "Exam updates",
+   "seen": "27 Dec 2026"
+  },
+  {
+   "title": "Updated Vacancies as on 23.12.2026 for Common Recruitment Process for CRP-CSA-XVI",
+   "url": "https://www.ibps.in/wp-content/uploads/Annexure_Corrigendum_23.12.2026.pdf",
+   "source": "IBPS",
+   "type": "Job forms",
+   "seen": "27 Dec 2026"
+  },
+  {
+   "title": "RCF Recruitment for the post of Officer (Finance) E1 Grade Registration From 24-Dec-2026",
+   "url": "https://ibpsreg.ibps.in/rcffodec26/",
+   "source": "IBPS",
+   "type": "Job forms",
+   "seen": "27 Dec 2026"
+  },
+  {
+   "title": "RCF Recruitment of Operator (Chemical) Trainee Registration From 23-Dec-26",
+   "url": "https://ibpsreg.ibps.in/rcflocedec26/",
+   "source": "IBPS",
+   "type": "Job forms",
+   "seen": "27 Dec 2026"
+  },
+  {
+   "title": "NABARD Recruitment to the post of Assistant Manager Registration From 23-Dec-26",
+   "url": "https://ibpsreg.ibps.in/nabrdamdec26/",
+   "source": "IBPS",
+   "type": "Job forms",
+   "seen": "27 Dec 2026"
+  },
+  {
+   "title": "IPPBL Recruitment of Junior Associate (No Scale) and Assistant Manager (Scale-I) Registration From 21-Dec-26",
+   "url": "https://ibpsreg.ibps.in/ippblmay26/",
+   "source": "IBPS",
+   "type": "Job forms",
+   "seen": "27 Dec 2026"
+  },
+  {
+   "title": "RCF Recruitment of Various Posts Registration From 19-Dec-26",
+   "url": "https://ibpsreg.ibps.in/rcflvapdec26/",
+   "source": "IBPS",
+   "type": "Job forms",
+   "seen": "27 Dec 2026"
+  },
+  {
+   "title": "BOM Recruitment of Generalist Officers in Scale II Registration From 16-Dec-26",
+   "url": "https://ibpsreg.ibps.in/bomgeooct26/",
+   "source": "IBPS",
+   "type": "Job forms",
+   "seen": "27 Dec 2026"
+  },
+  {
+   "title": "CRNSSBL Recruitment of Junior Officers (Clerical Grade) Registration From 12-Dec-2026",
+   "url": "https://ibpsreg.ibps.in/crnssbloct26/",
+   "source": "IBPS",
+   "type": "Job forms",
+   "seen": "27 Dec 2026"
+  },
+  {
+   "title": "NSEL Direct Recruitment of Various Posts Registration From 09-Dec-2026",
+   "url": "https://ibpsreg.ibps.in/nseclnove26/",
+   "source": "IBPS",
+   "type": "Job forms",
+   "seen": "27 Dec 2026"
+  },
+  {
+   "title": "DPA Recruitment of AEE and ATM Registration From 05-Dec-2026",
+   "url": "https://ibpsreg.ibps.in/dpaaaesep26/",
+   "source": "IBPS",
+   "type": "Job forms",
+   "seen": "27 Dec 2026"
+  },
+  {
+   "title": "SBI Recruitment of SCO (Rajbhasha Adhikari (JMGS-I)) Registration From 30-Nov-2026",
+   "url": "https://ibpsreg.ibps.in/sbirajmoct26/",
+   "source": "IBPS",
+   "type": "Job forms",
+   "seen": "27 Dec 2026"
+  },
+  {
+   "title": "RECRUITMENT EXAMS",
+   "url": "https://www.ibps.in/index.php/recruitment/",
+   "source": "IBPS",
+   "type": "Job forms",
+   "seen": "27 Dec 2026"
+  },
+  {
+   "title": "Personnel Selection Services for Recruitment, Promotion and Placement",
+   "url": "https://www.ibps.in/index.php/services",
+   "source": "IBPS",
+   "type": "Job forms",
+   "seen": "27 Dec 2026"
+  },
+  {
+   "title": "Capacity Building Training for Interviewing Skills, Conduct of Group Discussions",
+   "url": "https://www.ibps.in/index.php/services",
+   "source": "IBPS",
    "type": "Exam updates",
    "seen": "27 Dec 2026"
   }
