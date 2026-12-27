@@ -1,0 +1,53 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sarkari Suchna: govt. jobs, admit cards and results</title>
+<meta name="description" content="Latest government job forms, admit cards, exam notices and results, linked to official websites.">
+<link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#eef2f7;--card:#fff;--ink:#14244a;--stamp:#b3204d;--line:#c5cfe0}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.5 Mukta,system-ui,sans-serif}
+header{background:var(--ink);color:#fff;padding:24px 16px}header div,main,footer{max-width:760px;margin:auto}
+h1{margin:0;font-size:2.2rem;font-weight:800}header p{margin:4px 0}
+main,footer{padding:16px}
+input{width:100%;padding:12px;font:inherit;border:2px solid var(--ink);border-radius:4px}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+button{font:inherit;padding:6px 14px;border:1px solid var(--ink);background:none;color:var(--ink);border-radius:4px;cursor:pointer}
+button[aria-pressed=true]{background:var(--stamp);border-color:var(--stamp);color:#fff}
+ul{list-style:none;padding:0;background:var(--card);border-top:3px solid var(--ink)}
+li{padding:12px;border-bottom:1px solid var(--line)}a{color:var(--ink);font-weight:600}
+small{display:block}b{color:var(--stamp)}
+</style></head><body>
+<header><div><h1>Sarkari Suchna</h1><p>Job forms, admit cards and results from official websites.</p><p id="time"></p></div></header>
+<main>
+<input id="q" type="search" placeholder="Search, for example UPSC or clerk" aria-label="Search notices">
+<nav id="tabs"></nav>
+<ul id="list"><li>Loading notices…</li></ul>
+<h2>Official websites</h2><p id="sites"></p>
+</main>
+<footer>This is not a government website. Always confirm dates and details on the official site before applying or paying any fee.</footer>
+<script>
+const $=id=>document.getElementById(id);
+let data={items:[],sites:[]},tab="All";
+const el=(tag,text)=>{const e=document.createElement(tag);e.textContent=text;return e};
+const link=(text,url)=>{const a=el("a",text);a.href=url;a.target="_blank";a.rel="noopener";return a};
+function draw(){
+  const q=$("q").value.toLowerCase();
+  const rows=data.items.filter(i=>(tab=="All"||i.type==tab)&&(i.title+i.source).toLowerCase().includes(q));
+  $("list").replaceChildren(...rows.slice(0,100).map(i=>{
+    const li=el("li",""),s=el("small","");
+    s.append(el("b",i.type)," from "+i.source+", first seen "+i.seen);
+    li.append(link(i.title,i.url),s);return li}));
+  if(!rows.length)$("list").append(el("li","No notices found. Try another word or check the official websites below."));
+}
+["All","Job forms","Admit cards","Results","Exam updates"].forEach(t=>{
+  const b=el("button",t);b.setAttribute("aria-pressed",t==tab);
+  b.onclick=()=>{tab=t;document.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x==b));draw()};
+  $("tabs").append(b)});
+$("q").oninput=draw;
+fetch("data.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{
+  data=d;
+  $("time").textContent=d.updated?"Last checked: "+d.updated:"Waiting for the first update.";
+  d.sites.forEach(s=>$("sites").append(link(s.name,s.url),el("small",s.ok?"":"Could not be read in the last check. Visit it directly.")));
+  draw();
+}).catch(()=>$("list").replaceChildren(el("li","Notices could not load. Refresh the page.")));
+</script></body></html>
