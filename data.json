@@ -1,5 +1,5 @@
 {
- "updated": "30 Dec 2026, 03:21 AM IST",
+ "updated": "30 Dec 2026, 12:18 PM IST",
  "sites": [
   {
    "name": "UPSC",
@@ -19,7 +19,7 @@
   {
    "name": "IBPS",
    "url": "https://www.ibps.in/",
-   "ok": false
+   "ok": true
   },
   {
    "name": "UPPSC",
