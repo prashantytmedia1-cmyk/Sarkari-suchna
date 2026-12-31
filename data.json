@@ -1,5 +1,5 @@
 {
- "updated": "31 Dec 2026, 12:18 PM IST",
+ "updated": "31 Dec 2026, 10:50 PM IST",
  "sites": [
   {
    "name": "UPSC",
@@ -19,7 +19,7 @@
   {
    "name": "IBPS",
    "url": "https://www.ibps.in/",
-   "ok": false
+   "ok": true
   },
   {
    "name": "UPPSC",
@@ -33,6 +33,34 @@
   }
  ],
  "items": [
+  {
+   "title": "NABFID Recruitment of Officers (Senior Analyst Grade) On Full Term (Regular Basis) Registration From 31-Dec-2026",
+   "url": "https://ibpsreg.ibps.in/nabsagnov26/",
+   "source": "IBPS",
+   "type": "Job forms",
+   "seen": "31 Dec 2026"
+  },
+  {
+   "title": "NABFID Recruitment of Officers (Senior Analyst Grade) on Fixed Term Basis (On Contract) Registration From 31-Dec-2026",
+   "url": "https://ibpsreg.ibps.in/naboftnov26/",
+   "source": "IBPS",
+   "type": "Job forms",
+   "seen": "31 Dec 2026"
+  },
+  {
+   "title": "OICL Recruitment of 596 Administrative Officers (Scale-I) Registration From 29-Dec-2026",
+   "url": "https://ibpsreg.ibps.in/oiclaoapr26/",
+   "source": "IBPS",
+   "type": "Job forms",
+   "seen": "31 Dec 2026"
+  },
+  {
+   "title": "UIICL Recruitment of Assistant Registration From 26-Dec-2026",
+   "url": "https://ibpsreg.ibps.in/uiiclajul26/",
+   "source": "IBPS",
+   "type": "Job forms",
+   "seen": "31 Dec 2026"
+  },
   {
    "title": "Examination Calendar",
    "url": "https://www.upsc.gov.in/examination-calendar/",
