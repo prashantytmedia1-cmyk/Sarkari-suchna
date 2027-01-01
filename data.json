@@ -1,5 +1,5 @@
 {
- "updated": "01 Jan 2027, 11:05 PM IST",
+ "updated": "02 Jan 2027, 05:21 AM IST",
  "sites": [
   {
    "name": "UPSC",
@@ -19,7 +19,7 @@
   {
    "name": "IBPS",
    "url": "https://www.ibps.in/",
-   "ok": false
+   "ok": true
   },
   {
    "name": "UPPSC",
@@ -33,6 +33,27 @@
   }
  ],
  "items": [
+  {
+   "title": "Advertisement for Direct Recruitment of Professor & Deputy Manager - AI Application Developer on Regular Basis in IBPS",
+   "url": "https://www.ibps.in/wp-content/uploads/1.ADVERTISEMENT_FOR_PROFESSOR_AND_DM-AI_APPLICATION_DEVELOPER.pdf",
+   "source": "IBPS",
+   "type": "Job forms",
+   "seen": "02 Jan 2027"
+  },
+  {
+   "title": "Advertisement for appointment of Executive Secretary to Director & Chief Hindi Officer on Fixed-term Full-time Contract basis",
+   "url": "https://www.ibps.in/wp-content/uploads/ADVERTISEMENT_FOR_EXEC_SECT__CH_HINDI_OFFICER_ON_CONTRACT_2.pdf",
+   "source": "IBPS",
+   "type": "Job forms",
+   "seen": "02 Jan 2027"
+  },
+  {
+   "title": "Apply Online for Various Posts in IBPS",
+   "url": "https://ibpsreg.ibps.in/ibpsvapdec26/",
+   "source": "IBPS",
+   "type": "Job forms",
+   "seen": "02 Jan 2027"
+  },
   {
    "title": "Notification for Common Recruitment Process for CRP- PO/MTs-XVI",
    "url": "https://www.ibps.in/wp-content/uploads/Detailed-Notification_CRP-PO-XVI_Final_V1_30.06.2026.pdf",
